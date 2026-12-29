@@ -1,0 +1,13 @@
+[package]
+name = "freemail"
+version = "0.1.0"
+edition = "2021"
+description = "A native mail client in Rust, shaped like Gmail"
+license = "MIT"
+repository = "https://github.com/auxdev2/freemail"
+
+[dependencies]
+eframe = "0.38"
+
+[profile.release]
+opt-level = 3
